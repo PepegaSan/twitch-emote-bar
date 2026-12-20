@@ -27,4 +27,4 @@ Load it unpacked in Chrome or Edge. `start.bat` opens the extensions page, or do
 
 ## License
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
